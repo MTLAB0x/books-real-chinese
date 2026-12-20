@@ -95,3 +95,42 @@ h1,h2,h3{text-wrap:balance;word-break:auto-phrase}
 .author-books small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
 .author-books .no-cover{justify-content:flex-end}
 @media(max-width:760px){.author-books ul{gap:12px}.author-books img{max-width:92px}}
+
+/* ===== buy flow (2026-12): shared Amazon button block ===== */
+.buy{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.buy-button{gap:12px!important;text-align:center}
+.buy-price{font-size:14px!important;font-weight:700;line-height:1.6;margin:0!important;color:#222}
+.buy-note{font-size:12px!important;line-height:1.7;margin:0!important;color:#3b3734}
+.button.light{background:#fff;color:#222;box-shadow:0 5px 0 rgba(0,0,0,.16)}
+.hero-actions .buy{gap:8px}
+.hero-actions .buy-note{font-weight:700;color:#222}
+.hero-actions .hero-conv{font-size:13px}
+.quiz-next{margin:18px 0 6px;padding:18px 16px 20px;border-radius:18px;background:#fff8e1}
+.quiz-next-lead{font-size:13px;line-height:1.8}
+.quiz-next-lead strong{font-size:15px}
+.phrase-card{margin:14px 0 10px;padding:16px 16px 6px;border-radius:14px;background:#fff;text-align:center}
+.phrase-zh{font-family:'Hiragino Sans GB','PingFang SC','Noto Sans SC',sans-serif;font-size:26px;font-weight:700;line-height:1.4}
+.phrase-py{font-size:15px;margin-top:2px}
+.phrase-ja{font-size:13px;margin-top:4px}
+.phrase-card .compare{justify-content:center;margin:12px 0 10px}
+.quiz-next-note{font-size:12px;line-height:1.8;margin-bottom:16px}
+.quiz-next .buy,.conv-next .buy{align-items:stretch}
+.quiz-next .buy-button,.conv-next .buy-button{width:100%;font-size:16px;padding:15px 18px;min-height:58px}
+.quiz-explain>.text-link{margin-top:16px}
+.free-label{display:inline-block;font-size:12px!important;font-weight:700;background:#fff;border-radius:30px;padding:5px 14px;margin:0 0 12px!important;box-shadow:0 3px 0 rgba(0,0,0,.08)}
+.role-legend{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;margin:14px 0 12px}
+.role-legend .role{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:800 12px Nunito;background:#fff2bd}
+.role-legend .role.b{background:#dceff4;margin-left:12px}
+.conversation-controls .role-play{flex:1 1 100%;order:3;background:#d9503f;color:#fff;font-size:15px;padding:14px 18px;min-height:54px;box-shadow:0 4px 0 #a8382b}
+.conversation-controls .small-audio:not(.role-play){flex:1 1 0}
+.conv-next{margin-top:20px;padding-top:20px;border-top:1px dashed var(--line)}
+.conv-next>p{font-size:13px;line-height:1.8;margin-bottom:14px}
+.conv-next>p strong{font-size:15px}
+.purchase-copy>.buy{margin-top:22px}
+.purchase-copy .buy-price{display:inline-block;background:#fff;color:#d9503f;border-radius:14px;padding:8px 16px;font-size:15px!important;box-shadow:0 4px 0 rgba(0,0,0,.1)}
+.purchase-copy .buy-note{font-weight:700}
+.release-line{font-size:13px!important;font-weight:700;margin-top:14px!important}
+.sticky-bar a{background:#d9503f;color:#fff;white-space:nowrap}
+@media(max-width:760px){.purchase-copy>.buy{align-items:stretch}.purchase-copy .buy-button{width:100%}.purchase-copy .buy-price{font-size:13px!important}.hero-actions .buy-button{font-size:14px}}
+.buy-price span,.hero-actions .buy-note span{display:inline-block;white-space:nowrap}
+@media(max-width:400px){.buy-price span:nth-child(2){font-size:.92em}}
